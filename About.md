@@ -1,7 +1,7 @@
 
 ---
 
-## 📖 2. About
+## 📖 About
 
 ```markdown
 # 🎥 About ReelTalk
