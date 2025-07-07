@@ -1,7 +1,7 @@
 
 ---
 
-## 📬 4. Contact
+## 📬 Contact
 
 ```markdown
 # 📬 Contact Us
