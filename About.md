@@ -1,6 +1,4 @@
 
----
-
 ## 📖 About
 
 ```markdown
@@ -33,4 +31,23 @@ We noticed a gap between platforms like Reddit (which lack structure for reviews
 ---
 
 ## 🧱 Project Structure
+
+````
+
+/client         --> React Frontend
+/server         --> Express Backend
+/database       --> MongoDB or PostgreSQL
+/config         --> API Keys and Secrets
+
+```
+
+---
+
+## 🛣️ Future Plans
+
+- Mobile app (React Native or Flutter)
+- AI-powered recommendation engine
+- Sub-communities by genre or creator
+- Watch party scheduling and calendar sync
+```
 
