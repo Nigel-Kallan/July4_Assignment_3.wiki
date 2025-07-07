@@ -1,7 +1,5 @@
 
-## 📖 About
 
-```markdown
 # 🎥 About ReelTalk
 
 ## What is ReelTalk?
@@ -49,5 +47,5 @@ We noticed a gap between platforms like Reddit (which lack structure for reviews
 - AI-powered recommendation engine
 - Sub-communities by genre or creator
 - Watch party scheduling and calendar sync
-```
+
 
