@@ -42,4 +42,3 @@ git clone https://github.com/nigel-kallan/reeltalk.git
 cd reeltalk
 npm install
 npm run dev
-📚 For more information, check out our [About](https://github.com/yourusername/reeltalk/wiki/About), [Contribute](https://github.com/yourusername/reeltalk/wiki/Contribute), or [Contact](https://github.com/yourusername/reeltalk/wiki/Contact) pages.
