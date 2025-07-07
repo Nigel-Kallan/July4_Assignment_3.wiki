@@ -38,7 +38,7 @@
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/yourusername/reeltalk.git
+git clone https://github.com/nigel-kallan/reeltalk.git
 cd reeltalk
 npm install
 npm run dev
