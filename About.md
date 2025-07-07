@@ -30,16 +30,14 @@ We noticed a gap between platforms like Reddit (which lack structure for reviews
 
 ## 🧱 Project Structure
 
-````
+
 
 /client         --> React Frontend
 /server         --> Express Backend
 /database       --> MongoDB or PostgreSQL
 /config         --> API Keys and Secrets
 
-```
 
----
 
 ## 🛣️ Future Plans
 
