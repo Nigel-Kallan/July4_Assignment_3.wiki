@@ -1,9 +1,6 @@
 
----
 
-## 📬 Contact
 
-```markdown
 # 📬 Contact Us
 
 We’re always happy to connect! Whether you're a contributor, a film nerd, or just curious about the project—feel free to reach out.
@@ -44,6 +41,6 @@ We’re always happy to connect! Whether you're a contributor, a film nerd, or j
 - 🗓️ Join community movie nights (coming soon!)
 
 Let’s make film fandom more fun, open, and collaborative ✨
-````
 
----
+
+
