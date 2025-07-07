@@ -1,5 +1,4 @@
 
-## 🤝 Contribute
 
 
 # 🤝 Contributing to ReelTalk
